@@ -1,0 +1,5 @@
+=== Latence POST /analyser — mode mock, 20 appels ===
+minimum : 2.6 ms
+médiane : 3.3 ms
+maximum : 68.4 ms
+codes HTTP : [200]

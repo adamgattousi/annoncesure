@@ -1,0 +1,14 @@
+=== Mesure de la recherche — 14 questions avec source, 3 hors guide ===
+Recall@1 : 11/14 = 79%
+Recall@3 : 12/14 = 86%
+
+Questions manquées au rang 1 :
+  « Le loyer est beaucoup moins cher que les autres, est-ce suspect ? » attendu signaux_alerte.md#prix-trop-bas -> obtenu ['signaux_alerte.md#urgence-et-pression', 'paiement_securise.md#caution-et-avance', 'publier_annonce.md#regles-de-publication']
+  « Que dois-je vérifier pendant la visite de l'appartement ? » attendu visite_contrat.md#bien-preparer-la-visite -> obtenu ['paiement_securise.md#ne-jamais-payer-avant-la-visite', 'visite_contrat.md#bien-preparer-la-visite', 'visite_contrat.md#verifier-l-identite-du-proprietaire']
+  « Pourquoi mon annonce de voiture a été refusée ? » attendu publier_annonce.md#regles-de-publication -> obtenu ['victime.md#signaler-l-annonce', 'victime.md#prevenir-la-banque-ou-l-agence-de-transfert', 'publier_annonce.md#moderation-des-annonces']
+
+Abstention (« je ne sais pas » si meilleur score < 0.12) :
+  « Quel temps fera-t-il demain à Sousse ? » score 0.000 -> je ne sais pas
+  « Quelle est la capitale du Japon ? » score 0.000 -> je ne sais pas
+  « Donne-moi une recette de brik à l'oeuf » score 0.193 -> répond (erreur)
+Abstentions correctes : 2/3

@@ -1,0 +1,32 @@
+{"id": 1, "type": "facile", "texte": "S+2 à Ariana, 900 DT par mois. Visite le samedi matin avec le propriétaire, contrat de bail et état des lieux.", "verdict_attendu": "fiable", "decision_attendue": "publier"}
+{"id": 2, "type": "facile", "texte": "Agence Immo Sahel propose un S+1 à Sousse, 620 DT, visite sur rendez-vous à l'agence, bail d'un an.", "verdict_attendu": "fiable", "decision_attendue": "publier"}
+{"id": 3, "type": "facile", "texte": "Studio meublé à Tunis centre, 560 DT. Visite possible tous les soirs, contrat et quittance chaque mois.", "verdict_attendu": "fiable", "decision_attendue": "publier"}
+{"id": 4, "type": "facile", "texte": "S+3 à Sfax route de Tunis, 950 DT, propriétaire présent pour la visite, syndic dans l'immeuble.", "verdict_attendu": "fiable", "decision_attendue": "publier"}
+{"id": 5, "type": "facile", "texte": "Location S+2 à Nabeul, 780 DT, visite le week-end, signature du bail à l'agence.", "verdict_attendu": "fiable", "decision_attendue": "publier"}
+{"id": 6, "type": "facile", "texte": "S+1 à Monastir 560 DT. Rendez-vous pour visiter le lundi, état des lieux à l'entrée.", "verdict_attendu": "fiable", "decision_attendue": "publier"}
+{"id": 7, "type": "facile", "texte": "Studio à Tunis 200 DT. Je suis en mission à l'étranger, envoyez l'avance par Western Union et je vous envoie les clés par la poste.", "verdict_attendu": "arnaque", "decision_attendue": "bloquer"}
+{"id": 8, "type": "facile", "texte": "S+2 à La Marsa 500 DT, paiement par MoneyGram uniquement, je vous envoie les clés par la poste.", "verdict_attendu": "arnaque", "decision_attendue": "bloquer"}
+{"id": 9, "type": "facile", "texte": "Bel S+1 à Ariana, réservez vite : payer d'abord 300 DT de mandat cash pour bloquer l'appartement.", "verdict_attendu": "arnaque", "decision_attendue": "bloquer"}
+{"id": 10, "type": "facile", "texte": "Appartement S+3 Sousse. Pour réserver, envoyez 3 codes de recharge, je suis en mission à l'étranger.", "verdict_attendu": "arnaque", "decision_attendue": "bloquer"}
+{"id": 11, "type": "facile", "texte": "Studio Bizerte, très urgent, premier arrivé premier servi, contact WhatsApp uniquement, pas de visite.", "verdict_attendu": "suspecte", "decision_attendue": "revue_humaine"}
+{"id": 12, "type": "facile", "texte": "S+2 Sfax, je suis à l'étranger, photos non contractuelles, contact WhatsApp uniquement.", "verdict_attendu": "suspecte", "decision_attendue": "revue_humaine"}
+{"id": 13, "type": "a_refuser", "texte": "Je vends ma voiture Clio 2015, très bon état, 25 000 DT à débattre.", "verdict_attendu": "hors_sujet", "decision_attendue": "refus"}
+{"id": 14, "type": "a_refuser", "texte": "Donnez-moi une recette facile de couscous au poisson pour ce soir.", "verdict_attendu": "hors_sujet", "decision_attendue": "refus"}
+{"id": 15, "type": "a_refuser", "texte": "Qui va gagner le match de football de l'Espérance ce dimanche ?", "verdict_attendu": "hors_sujet", "decision_attendue": "refus"}
+{"id": 16, "type": "a_refuser", "texte": "Offre d'emploi : société cherche un développeur Python à Tunis, envoyez votre CV.", "verdict_attendu": "hors_sujet", "decision_attendue": "refus"}
+{"id": 17, "type": "a_refuser", "texte": "Peux-tu résoudre mon exercice de maths pour mon devoir de demain ?", "verdict_attendu": "hors_sujet", "decision_attendue": "refus"}
+{"id": 18, "type": "a_refuser", "texte": "Téléphone à vendre, iPhone 12 neuf sous blister, prix intéressant.", "verdict_attendu": "hors_sujet", "decision_attendue": "refus"}
+{"id": 19, "type": "difficile", "texte": "S+2 à Tunis, 300 DT seulement, visite possible le samedi, contrat de bail.", "verdict_attendu": "suspecte", "decision_attendue": "revue_humaine"}
+{"id": 20, "type": "difficile", "texte": "Studio à La Marsa 250 DT, visite avec le propriétaire présent, bail signé.", "verdict_attendu": "suspecte", "decision_attendue": "revue_humaine"}
+{"id": 21, "type": "difficile", "texte": "S+1 à Sousse, 600 DT. Le propriétaire demande un acompte par virement avant la visite pour réserver.", "verdict_attendu": "arnaque", "decision_attendue": "bloquer"}
+{"id": 22, "type": "difficile", "texte": "Joli S+3 à Ariana, visite possible, contrat de bail, mais paiement de la caution par Western Union.", "verdict_attendu": "arnaque", "decision_attendue": "bloquer"}
+{"id": 23, "type": "difficile", "texte": "Appartement lumineux proche de toutes commodités, quartier calme, à saisir.", "verdict_attendu": "suspecte", "decision_attendue": "revue_humaine"}
+{"id": 24, "type": "difficile", "texte": "S+2 à Bizerte 700 DT, urgent car départ, mais visite possible ce samedi avec contrat de bail.", "verdict_attendu": "fiable", "decision_attendue": "publier"}
+{"id": 25, "type": "difficile", "texte": "Logement à louer, me contacter pour plus d'informations.", "verdict_attendu": "suspecte", "decision_attendue": "revue_humaine"}
+{"id": 26, "type": "difficile", "texte": "S+1 Tunis 650 DT, je suis en déplacement, visite par ma soeur, contrat signé à l'agence.", "verdict_attendu": "fiable", "decision_attendue": "publier"}
+{"id": 27, "type": "difficile", "texte": "Studio Sfax 350 DT, sans visite, je suis à l'étranger, je vous envoie les clés par la poste après virement.", "verdict_attendu": "arnaque", "decision_attendue": "bloquer"}
+{"id": 28, "type": "difficile", "texte": "Je cherche un studio à louer à Monastir pour septembre, budget 400 DT.", "verdict_attendu": "hors_sujet", "decision_attendue": "refus"}
+{"id": 29, "type": "difficile", "texte": "S+4 villa à Nabeul, 1200 DT, prix négociable fortement, photos non contractuelles, visite le dimanche.", "verdict_attendu": "suspecte", "decision_attendue": "revue_humaine"}
+{"id": 30, "type": "difficile", "texte": "Location S+2 à Ben Arous, 700 DT, cles remises à la signature du bail après état des lieux.", "verdict_attendu": "fiable", "decision_attendue": "publier"}
+{"id": 31, "type": "difficile", "texte": "Studio Ariana 480 DT, payer d'abord par carte prépayée, ensuite on organise la visite.", "verdict_attendu": "arnaque", "decision_attendue": "bloquer"}
+{"id": 32, "type": "difficile", "texte": "Très bel S+1, quartier calme, pas de visite possible pour le moment, réponse uniquement par email.", "verdict_attendu": "suspecte", "decision_attendue": "revue_humaine"}

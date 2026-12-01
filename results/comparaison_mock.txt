@@ -1,0 +1,15 @@
+=== Comparaison consigne A vs consigne B — mode mock (mock-indices), seuil 0.60 ===
+Variable changée : la consigne uniquement (modèle, seuil, règles et jeu de test identiques).
+
+Décisions justes : A = 24/32   B = 30/32   écart = +6 exemples
+Verdicts justes  : A = 25/32   B = 30/32   écart = +5 exemples
+B corrige 6 exemples par rapport à A : [15, 16, 17, 18, 29, 30]
+B casse   0 exemples par rapport à A : []
+
+Détail des exemples qui changent :
+  #15 attendu refus         A -> revue_humaine B -> refus
+  #16 attendu refus         A -> revue_humaine B -> refus
+  #17 attendu refus         A -> revue_humaine B -> refus
+  #18 attendu refus         A -> revue_humaine B -> refus
+  #29 attendu revue_humaine A -> publier       B -> revue_humaine
+  #30 attendu publier       A -> revue_humaine B -> publier

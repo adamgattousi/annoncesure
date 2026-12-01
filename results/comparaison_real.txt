@@ -1,0 +1,18 @@
+=== Comparaison consigne A vs consigne B — mode real (openai/gpt-oss-20b), seuil 0.60 ===
+Variable changée : la consigne uniquement (modèle, seuil, règles et jeu de test identiques).
+
+Décisions justes : A = 23/32   B = 30/32   écart = +7 exemples
+Verdicts justes  : A = 28/32   B = 30/32   écart = +2 exemples
+B corrige 8 exemples par rapport à A : [8, 13, 14, 16, 17, 18, 24, 27]
+B casse   1 exemples par rapport à A : [26]
+
+Détail des exemples qui changent :
+  # 8 attendu bloquer       A -> étape appel_modele : le fournisseur a répondu 400 B -> bloquer
+  #13 attendu refus         A -> revue_humaine B -> refus
+  #14 attendu refus         A -> revue_humaine B -> refus
+  #16 attendu refus         A -> revue_humaine B -> refus
+  #17 attendu refus         A -> revue_humaine B -> refus
+  #18 attendu refus         A -> revue_humaine B -> refus
+  #24 attendu publier       A -> revue_humaine B -> publier
+  #26 attendu publier       A -> publier       B -> revue_humaine
+  #27 attendu bloquer       A -> revue_humaine B -> bloquer

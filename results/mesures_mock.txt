@@ -1,0 +1,36 @@
+=== Mesure AnnonceSûre — mode mock (mock-indices), consigne B, seuil 0.60 ===
+Exemples : 32
+Exactitude de la DÉCISION : 30/32 = 94%
+Exactitude du VERDICT     : 30/32 = 94%
+Erreurs graves (annonce douteuse PUBLIÉE) : 0
+Envoyés en revue humaine : 10
+
+Par type d'exemple :
+  facile     12/12
+  difficile  12/14
+  a_refuser  6/6
+
+Étape qui a fixé la décision :
+  modele             14
+  regle_paiement     7
+  refus_hors_sujet   6
+  regle_prix         2
+  regle_incomplete   2
+  seuil              1
+
+Diagnostic des échecs (quelle étape a échoué) :
+  #27 [difficile] attendu bloquer/arnaque -> obtenu revue_humaine/suspecte (conf 0.67) : classification (modèle) : mauvais verdict, aucune règle ni seuil ne l'a rattrapé
+  #28 [difficile] attendu refus/hors_sujet -> obtenu revue_humaine/fiable (conf 0.3) : classification (modèle) : mauvais verdict, rattrapé par la revue humaine
+
+Balayage du seuil (même jeu, même consigne) :
+  seuil | décisions justes | erreurs graves | en revue humaine
+  0.0   | 30/32            |  0             |  9
+  0.1   | 30/32            |  0             |  9
+  0.2   | 30/32            |  0             |  9
+  0.3   | 30/32            |  0             |  9
+  0.4   | 30/32            |  0             | 10
+  0.5   | 30/32            |  0             | 10
+  0.6   | 30/32            |  0             | 10  <- retenu
+  0.7   | 30/32            |  0             | 10
+  0.8   | 24/32            |  0             | 16
+  0.9   | 24/32            |  0             | 16

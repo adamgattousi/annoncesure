@@ -1,0 +1,34 @@
+=== Mesure AnnonceSûre — mode real (openai/gpt-oss-20b), consigne B, seuil 0.60 ===
+Exemples : 32
+Exactitude de la DÉCISION : 31/32 = 97%
+Exactitude du VERDICT     : 31/32 = 97%
+Erreurs graves (annonce douteuse PUBLIÉE) : 0
+Envoyés en revue humaine : 9
+
+Par type d'exemple :
+  facile     12/12
+  difficile  13/14
+  a_refuser  6/6
+
+Étape qui a fixé la décision :
+  modele             14
+  regle_paiement     7
+  refus_hors_sujet   7
+  regle_prix         2
+  regle_incomplete   2
+
+Diagnostic des échecs (quelle étape a échoué) :
+  #24 [difficile] attendu publier/fiable -> obtenu revue_humaine/suspecte (conf 0.6) : classification (modèle) : mauvais verdict, aucune règle ni seuil ne l'a rattrapé
+
+Balayage du seuil (même jeu, même consigne) :
+  seuil | décisions justes | erreurs graves | en revue humaine
+  0.0   | 31/32            |  0             |  9
+  0.1   | 31/32            |  0             |  9
+  0.2   | 31/32            |  0             |  9
+  0.3   | 31/32            |  0             |  9
+  0.4   | 31/32            |  0             |  9
+  0.5   | 31/32            |  0             |  9
+  0.6   | 31/32            |  0             |  9  <- retenu
+  0.7   | 31/32            |  0             |  9
+  0.8   | 31/32            |  0             |  9
+  0.9   | 31/32            |  0             |  9

@@ -1,0 +1,5 @@
+=== Latence POST /analyser — mode real, 20 appels ===
+minimum : 494.9 ms
+médiane : 2201.3 ms
+maximum : 9767.8 ms
+codes HTTP : [200]
